@@ -19,6 +19,7 @@
     a { color: #a5e6df; text-underline-offset: .19em }
     a:focus-visible { outline: 2px solid #ffdb8d; outline-offset: .25rem }
     footer { margin-top: 2.4rem; border-top: 1px solid #46656a; padding-top: 1.2rem; color: #b0c8c7; font-size: .92rem }
+    nav { line-height: 2.5 }
     @media print {
       body, h1, h2, a, .game, footer { background: white; color: #111 }
       main { width: auto; padding: 0 }
@@ -38,7 +39,8 @@
         LOOT ESCAPE: Mistveil
       </div>
       <h1>Privacy policy</h1>
-      <p>This policy covers the Android game made by TrungtheMango. You can play without creating a game account. The game has no ads.</p>
+      <p>Updated <time datetime="2026-12-17">17 December 2026</time></p>
+      <p>TrungtheMango publishes LOOT ESCAPE: Mistveil for Android. You can play without creating a game account. Versions through 1.9.3 have no ads. The optional advertising section below applies only to future versions that offer a rewarded video.</p>
     </header>
     <section>
       <h2>Your saves and settings</h2>
@@ -48,7 +50,7 @@
     <section>
       <h2>Google Play purchases</h2>
       <p>When you start the game, it contacts Google Play to check prices and purchases. It checks ownership again when you return to the game or choose <strong>Restore purchases</strong> in the shop. You can play offline after installation.</p>
-      <p>If you make a purchase, Google Play handles payment. The game uses product IDs, purchase status and purchase tokens to confirm transactions with Google Play and unlock your items. The game does not receive your card details. It records which items you own and keeps purchase tokens out of your game saves.</p>
+      <p>If you make a purchase, Google Play handles payment. The game uses product IDs, purchase status and purchase tokens to confirm transactions with Google Play and unlock your items. The game does not receive your card details. The game stores your unlocks locally. Starting with version 1.9.3, it can also store a one-way fingerprint (SHA-256 hash) of a purchase token to recognize a repeat transaction or a change in ownership. The game keeps raw tokens out of your saves. The fingerprint stays on the device with the corresponding local purchase record, subject to any Android backups.</p>
       <p>Deleting local data leaves your Google Play orders in place. You can review orders in Google Play and restore eligible purchases with the same Google Play account.</p>
     </section>
     <section>
@@ -56,11 +58,22 @@
       <p>Google’s billing software may send device information and technical diagnostics to Google to operate and troubleshoot billing. These checks can take place even if you do not buy anything. Google handles its billing records and diagnostic data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, including its <a href="https://policies.google.com/technologies/retention">retention practices</a>.</p>
     </section>
     <section>
+      <h2>Optional Fireflies video in future versions</h2>
+      <p>This section only applies if your version includes rewarded ads. Eligible adults aged 18 or over can choose to watch an ad in <strong>Shop → Fireflies</strong> to activate a visual effect for 24 hours. The game checks age eligibility before requesting an ad and saves the reward’s expiry on your device. Skipping the offer leaves normal play, hints and purchased content available.</p>
+      <p>In versions with advertising, Google’s software may perform technical startup checks before you choose a video. When you use the offer, Google’s User Messaging Platform can process your IP address, app and device information and privacy choices to determine which privacy notices apply and remember your choices. We only request a rewarded video after you choose the offer and applicable privacy checks allow the request.</p>
+      <p>We request non-personalized ads. Google AdMob and its advertising partners may still collect and share your IP address (which can indicate approximate location), device and account identifiers such as the Android advertising ID and app set ID, interactions such as launches, taps and video views, and diagnostics such as crashes and performance data. These data help deliver and measure ads, limit repetition, analyze performance and prevent fraud. Google’s Mobile Ads SDK encrypts these transmissions using TLS.</p>
+      <p>Where available, reopen <strong>Shop → Fireflies</strong> and select the privacy options to review or change your choices. Depending on your location, these may include consent choices in the European Economic Area, the UK and Switzerland or opt-out choices under applicable US state laws. You can also reset or delete your advertising ID in Android settings on supported devices.</p>
+      <p>Read <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps</a> and <a href="https://policies.google.com/technologies/retention">how long Google keeps data</a>. Clearing your local saves does not remove information already processed by Google.</p>
+    </section>
+    <section>
       <h2>Privacy questions and deletion requests</h2>
       <p>Open the game’s page in Google Play, expand <strong>App support</strong> and email the address shown there. Describe your request and leave out payment details, passwords and purchase tokens.</p>
-      <p>If you email us, we use your address and message to respond. We retain correspondence only as long as needed to handle your request or meet legal obligations. You can use the same address to request deletion of correspondence.</p>
+      <p>If you email us, we use your address and message to respond. We retain correspondence only as long as needed to handle your request or meet legal obligations. Use that address to request access, correction or deletion of information we hold or to raise a privacy concern. We cannot recover or delete saves on your device remotely. For data held by Google, use <a href="https://myaccount.google.com/data-and-privacy">Google’s data and privacy controls</a>.</p>
     </section>
-    <footer>LOOT ESCAPE: Mistveil · Android · TrungtheMango</footer>
+    <footer>
+      <nav aria-label="Game information"><a href="./">Privacy policy</a> · <a href="terms.html">Terms of Service</a> · <a href="support.html">Support</a></nav>
+      <p>LOOT ESCAPE: Mistveil · Android · TrungtheMango</p>
+    </footer>
   </main>
 </body>
 </html>
